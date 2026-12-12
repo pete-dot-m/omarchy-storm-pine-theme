@@ -1,6 +1,6 @@
 # Storm Pine
 
-A dark Omarchy theme inspired by lightning over water, a stained-glass dome, and fog between the pines. Seafoam marks the active window against deep navy. Slate blue and sage carry through the terminal.
+A dark Omarchy theme inspired by rainy forests, silence, and fog between the pines. Seafoam marks the active window against deep navy. Slate blue and sage carry through the terminal.
 
 ![Storm Pine desktop with a terminal editor and system monitor over Pine Shroud](preview.png)
 
@@ -16,14 +16,14 @@ To switch back to an installed copy, run `omarchy theme set "Storm Pine"`.
 
 ## Palette
 
-| Role | Hex |
-| --- | --- |
+| Role       | Hex       |
+| ---------- | --------- |
 | Background | `#051623` |
 | Foreground | `#d2d8d8` |
-| Accent | `#89beb5` |
-| Selection | `#214557` |
-| Blue | `#78a7d1` |
-| Green | `#a4b18c` |
+| Accent     | `#89beb5` |
+| Selection  | `#214557` |
+| Blue       | `#78a7d1` |
+| Green      | `#a4b18c` |
 
 Omarchy generates application colors from [colors.toml](colors.toml). To check changes and render a preview, run `omarchy agent look theme "$PWD"` from this directory.
 
@@ -39,11 +39,11 @@ omarchy theme bg next
 
 The three photographs were released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) before Unsplash changed its license in June 2017. The links below document each dedication on Wikimedia Commons.
 
-| Wallpaper | Source | Photographer | Resolution |
-| --- | --- | --- | --- |
-| [Mist Ridge](backgrounds/1-mist-ridge.jpg) | [Mist over a dark forest](https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_%28Unsplash%29.jpg) | Paul Gilmore | 5472 × 3080 |
-| [Dark Forest](backgrounds/2-dark-forest.jpg) | [The Dark Forest](https://commons.wikimedia.org/wiki/File:The_Dark_Forest_%28Unsplash%29.jpg) | Max Delsid | 2431 × 2422 |
-| [Pine Shroud](backgrounds/3-pine-shroud.jpg) | [Misty shroud over a forest](https://commons.wikimedia.org/wiki/File:Misty_shroud_over_a_forest_%28Unsplash%29.jpg) | Jay Mantri | 2200 × 1467 |
+| Wallpaper                                    | Source                                                                                                              | Photographer | Resolution  |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------ | ----------- |
+| [Mist Ridge](backgrounds/1-mist-ridge.jpg)   | [Mist over a dark forest](https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_%28Unsplash%29.jpg)       | Paul Gilmore | 5472 × 3080 |
+| [Dark Forest](backgrounds/2-dark-forest.jpg) | [The Dark Forest](https://commons.wikimedia.org/wiki/File:The_Dark_Forest_%28Unsplash%29.jpg)                       | Max Delsid   | 2431 × 2422 |
+| [Pine Shroud](backgrounds/3-pine-shroud.jpg) | [Misty shroud over a forest](https://commons.wikimedia.org/wiki/File:Misty_shroud_over_a_forest_%28Unsplash%29.jpg) | Jay Mantri   | 2200 × 1467 |
 
 ## Licensing
 
