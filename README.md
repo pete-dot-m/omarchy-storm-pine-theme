@@ -2,16 +2,14 @@
 
 A dark Omarchy theme inspired by lightning over water, a stained-glass dome, and fog between the pines. Seafoam marks the active window against deep navy. Slate blue and sage carry through the terminal.
 
-![Storm Pine desktop preview with Blue Hour](preview.png)
+![Storm Pine terminal and seafoam window borders over the misty pine ridge](preview.png)
 
 ## Install
 
-Once published, copy the HTTPS clone URL from the repository’s Code menu and run the following in Bash or Zsh. Omarchy replaces any existing local theme named Storm Pine, so back up local edits first.
+Run this command in an Omarchy terminal to install and activate Storm Pine. If you’ve edited an existing copy, back up your changes first. The installer replaces `~/.config/omarchy/themes/storm-pine/`.
 
 ```sh
-printf 'Theme repository URL: '
-read -r repo
-omarchy theme install "$repo"
+omarchy theme install https://github.com/pete-dot-m/omarchy-storm-pine-theme.git
 ```
 
 To switch back to an installed copy, run `omarchy theme set "Storm Pine"`.
@@ -29,16 +27,24 @@ To switch back to an installed copy, run `omarchy theme set "Storm Pine"`.
 
 Omarchy generates application colors from [colors.toml](colors.toml). To check changes and render a preview, run `omarchy agent look theme "$PWD"` from this directory.
 
-## Wallpaper sources
+## Wallpapers
+
+Storm Pine starts with **Mist Ridge**. Run the following command to cycle through the backgrounds while the theme is active.
+
+```sh
+omarchy theme bg next
+```
+
+### Photo credits
 
 The three photographs were released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) before Unsplash changed its license in June 2017. The links below document each dedication on Wikimedia Commons.
 
-| Background | Photographer | Resolution |
-| --- | --- | --- |
-| [Mist over a dark forest](https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_%28Unsplash%29.jpg) (default) | Paul Gilmore | 5472 × 3080 |
-| [The Dark Forest](https://commons.wikimedia.org/wiki/File:The_Dark_Forest_%28Unsplash%29.jpg) | Max Delsid | 2431 × 2422 |
-| [Misty shroud over a forest](https://commons.wikimedia.org/wiki/File:Misty_shroud_over_a_forest_%28Unsplash%29.jpg) | Jay Mantri | 2200 × 1467 |
+| Wallpaper | Source | Photographer | Resolution |
+| --- | --- | --- | --- |
+| [Mist Ridge](backgrounds/1-mist-ridge.jpg) | [Mist over a dark forest](https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_%28Unsplash%29.jpg) | Paul Gilmore | 5472 × 3080 |
+| [Dark Forest](backgrounds/2-dark-forest.jpg) | [The Dark Forest](https://commons.wikimedia.org/wiki/File:The_Dark_Forest_%28Unsplash%29.jpg) | Max Delsid | 2431 × 2422 |
+| [Pine Shroud](backgrounds/3-pine-shroud.jpg) | [Misty shroud over a forest](https://commons.wikimedia.org/wiki/File:Misty_shroud_over_a_forest_%28Unsplash%29.jpg) | Jay Mantri | 2200 × 1467 |
 
 ## Licensing
 
-The Storm Pine palette and original documentation are available under the [MIT License](LICENSE). The photographs retain their CC0 dedications. The Omarchy preview shows the first photograph.
+The Storm Pine palette and original documentation are available under the [MIT License](LICENSE). The photographs retain their CC0 dedications. The Omarchy preview shows Mist Ridge.
