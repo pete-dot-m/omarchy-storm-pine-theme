@@ -2,7 +2,7 @@
 
 A dark Omarchy theme inspired by lightning over water, a stained-glass dome, and fog between the pines. Seafoam marks the active window against deep navy. Slate blue and sage carry through the terminal.
 
-![Storm Pine terminal and seafoam window borders over the misty pine ridge](preview.png)
+![Storm Pine desktop with a terminal editor and system monitor over Pine Shroud](preview.png)
 
 ## Install
 
@@ -47,4 +47,4 @@ The three photographs were released under [CC0 1.0](https://creativecommons.org/
 
 ## Licensing
 
-The Storm Pine palette and original documentation are available under the [MIT License](LICENSE). The photographs retain their CC0 dedications. The Omarchy preview shows Mist Ridge.
+The Storm Pine palette and original documentation are available under the [MIT License](LICENSE). The photographs retain their CC0 dedications. The desktop screenshot shows Pine Shroud.
