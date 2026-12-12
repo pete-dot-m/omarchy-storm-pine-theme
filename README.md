@@ -41,4 +41,6 @@ These are local titles. The linked accounts uploaded the images to Wallhaven. Th
 
 ## Licensing
 
-No license has been selected for the palette. The wallpapers and the preview containing Blue Hour are excluded from any theme license unless separately authorized.
+The Storm Pine palette and original documentation are available under the [MIT License](LICENSE).
+
+The third-party wallpapers in `backgrounds/` and the desktop screenshot in `preview.png` are excluded from this license. Redistribution permissions for the images remain unverified.
