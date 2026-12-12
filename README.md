@@ -31,16 +31,14 @@ Omarchy generates application colors from [colors.toml](colors.toml). To check c
 
 ## Wallpaper sources
 
-These are local titles. The linked accounts uploaded the images to Wallhaven. The original artists and redistribution permissions are unverified.
+The three photographs were released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) before Unsplash changed its license in June 2017. The links below document each dedication on Wikimedia Commons.
 
-| Wallpaper | Wallhaven upload |
-| --- | --- |
-| Blue Hour (default) | [Gritbo](https://wallhaven.cc/w/0wer6r) |
-| Moss Steps | [periwrinkles](https://wallhaven.cc/w/72kx69) |
-| Low Cloud | [buluxisi](https://wallhaven.cc/w/zx1low) |
+| Background | Photographer | Resolution |
+| --- | --- | --- |
+| [Mist over a dark forest](https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_%28Unsplash%29.jpg) (default) | Paul Gilmore | 5472 × 3080 |
+| [The Dark Forest](https://commons.wikimedia.org/wiki/File:The_Dark_Forest_%28Unsplash%29.jpg) | Max Delsid | 2431 × 2422 |
+| [Misty shroud over a forest](https://commons.wikimedia.org/wiki/File:Misty_shroud_over_a_forest_%28Unsplash%29.jpg) | Jay Mantri | 2200 × 1467 |
 
 ## Licensing
 
-The Storm Pine palette and original documentation are available under the [MIT License](LICENSE).
-
-The third-party wallpapers in `backgrounds/` and the desktop screenshot in `preview.png` are excluded from this license. Redistribution permissions for the images remain unverified.
+The Storm Pine palette and original documentation are available under the [MIT License](LICENSE). The photographs retain their CC0 dedications. The Omarchy preview shows the first photograph.
